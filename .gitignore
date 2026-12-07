@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Bancos locais e dados de clientes
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Logs e sistema
+*.log
+.DS_Store
+Thumbs.db
